@@ -9,4 +9,4 @@ I build [mobile apps / tools / whatever you focus on] and work in AI output qual
 [e.g. JavaScript · React Native · Python · Firebase]
 
 ## 📫 Reach me
-[LinkedIn URL] · [email]
+[www.linkedin.com/in/emorypark] · [emory1park@gmail.com]
