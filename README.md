@@ -3,8 +3,7 @@
 I build [mobile apps / tools / whatever you focus on] and work in AI output quality evaluation.
 
 ## 🔧 What I'm working on
-- **[GameLog]**: [one line on what it does]
-- **[Project name]**: [one line on what it does]
+- **[GameLog]**: [Letterboxd for Videogames]
 
 ## 🛠 Tech I use
 [e.g. JavaScript · React Native · Python · Firebase]
